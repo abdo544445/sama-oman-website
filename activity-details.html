@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Structured activity details including date, time, OMR price, venue, organiser profile, and direct messaging on SAMA.">
+  <meta name="description" content="Activity schedule, venue, capacity, OMR fee, organiser profile, and direct message form on SAMA.">
   <title>Activity Details — SAMA سما</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@700&family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -35,48 +35,49 @@
   </header>
 
   <main id="main-content">
-    <section class="page-banner" aria-labelledby="detail-title">
+    <section class="page-masthead" aria-labelledby="detail-title">
       <div class="container">
         <ol class="breadcrumb" aria-label="Breadcrumb">
           <li><a href="index.html">Home</a></li>
-          <li><a href="explore.html">Explore Activities</a></li>
+          <li><a href="explore.html">Explore</a></li>
           <li id="detail-breadcrumb" aria-current="page">Painting Workshop</li>
         </ol>
-        <span id="detail-category" class="section-kicker">Art &amp; Culture &middot; Muscat</span>
+        <span id="detail-category" class="meta-label">Art &amp; Culture &middot; Muscat</span>
         <h1 id="detail-title">Painting Workshop</h1>
-        <p id="detail-intro">A creative workshop for all skill levels to explore painting techniques, learn from a local artist, and create your own artwork.</p>
+        <p id="detail-intro">A relaxed studio session for beginners and practising painters, guided by a local Muscat artist.</p>
       </div>
     </section>
 
-    <section class="section" aria-label="Activity details and registration">
+    <section class="band-content" aria-label="Activity details and registration">
       <div class="container details-layout">
-        <!-- Left Column: Photo Gallery, About the Activity, Organised By -->
-        <div>
-          <img id="detail-image" class="details-hero-img" src="images/act_painting.jpg" alt="Sunlit painting workshop in Muscat with wooden easels and coastal canvases" width="900" height="675">
+        <div class="details-main">
+          <div class="details-hero-frame">
+            <img id="detail-image" class="details-hero-img" src="images/act_painting.jpg" alt="Sunlit painting workshop in Muscat with wooden easels and coastal canvases" width="900" height="675">
+          </div>
           <div id="detail-thumbs" class="thumb-strip" role="group" aria-label="Activity photo gallery"></div>
 
-          <article class="content-card">
-            <h2>About the Activity</h2>
-            <p id="detail-about">Join a hands-on painting workshop where you will learn basic and advanced techniques, get guidance from an experienced artist, and create your own painting to take home.</p>
+          <article class="editorial-block">
+            <h2>About this session</h2>
+            <p id="detail-about">Join a hands-on painting workshop covering colour mixing, brush control, and coastal composition. All canvases and materials are prepared before you arrive, and you take your finished piece home.</p>
           </article>
 
-          <article class="content-card organiser-card">
-            <h2>Organised by</h2>
-            <p><strong id="detail-organiser">Muscat Art Community</strong></p>
-            <p id="detail-organiser-bio">A local group that organises art workshops and creative events across Oman.</p>
+          <article class="organiser-inset">
+            <span class="meta-label">Hosted by</span>
+            <h2 id="detail-organiser">Muscat Art Community</h2>
+            <p id="detail-organiser-bio">A local group running weekend painting sessions and open studio afternoons across Muscat.</p>
             <button id="toggle-msg-btn" class="btn btn-outline btn-sm" type="button" aria-expanded="false" aria-controls="message-panel">
               Message Organiser Directly
             </button>
 
             <div id="message-panel" class="message-panel" hidden>
-              <h3>Ask the Organiser</h3>
-              <p class="field-hint">Send a quick question inside SAMA without switching to external email.</p>
+              <h3>Ask the organiser</h3>
+              <p class="field-hint">Questions about supplies, seating, or beginner level go straight to the host.</p>
               <form id="msg-form" novalidate>
                 <div class="field">
                   <label for="msg-text">Your message <span class="req-star" aria-hidden="true">*</span></label>
-                  <textarea id="msg-text" name="message" placeholder="Ask about supplies, beginner level, or accessibility..." required></textarea>
+                  <textarea id="msg-text" name="message" placeholder="Ask about supplies, beginner level, or access..." required></textarea>
                 </div>
-                <div style="margin-top:0.75rem;">
+                <div class="msg-actions">
                   <button class="btn btn-accent btn-sm" type="submit">Send Message</button>
                 </div>
               </form>
@@ -85,9 +86,8 @@
           </article>
         </div>
 
-        <!-- Right Column: Metadata (Date/Time/10 OMR), CTAs, Structured Activity Details -->
         <aside class="sticky-aside" aria-label="Schedule and booking">
-          <div class="content-card">
+          <div class="booking-ledger">
             <div class="meta-triad">
               <div>
                 <span class="meta-label">Date</span>
@@ -98,7 +98,7 @@
                 <strong id="detail-time">4 pm &ndash; 7 pm</strong>
               </div>
               <div>
-                <span class="meta-label">Price</span>
+                <span class="meta-label">Fee</span>
                 <strong id="detail-price" class="price-omr">10.00 OMR</strong>
               </div>
             </div>
@@ -110,7 +110,7 @@
 
             <div id="action-status" class="status-banner" role="status" aria-live="polite" hidden></div>
 
-            <h2 style="margin-top:1.5rem; font-size:1.35rem;">Activity Details</h2>
+            <h2 class="ledger-subhead">Session details</h2>
             <ul class="facts-list">
               <li><strong>Suitable for</strong> <span id="detail-suitable">All levels (Beginners welcome)</span></li>
               <li><strong>Category</strong> <span id="detail-cat-val">Art &amp; Culture</span></li>
@@ -128,29 +128,29 @@
       <div class="footer-grid">
         <div>
           <p class="footer-brand">SAMA <span>سما</span></p>
-          <p>Connecting residents, students, and visitors with activities, creative workshops, and venues across Oman.</p>
+          <p>A local calendar for workshops, walks, exhibitions, and venue requests across the Sultanate of Oman.</p>
         </div>
         <div>
-          <h3>Pages</h3>
+          <h3>Directory</h3>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="explore.html">Explore Activities</a></li>
             <li><a href="activity-details.html?id=painting-workshop">Activity Details</a></li>
             <li><a href="request-space.html">Request a Space</a></li>
-            <li><a href="about.html">About SAMA &amp; FAQ</a></li>
+            <li><a href="about.html">About &amp; FAQ</a></li>
           </ul>
         </div>
         <div>
-          <h3>External Resources</h3>
+          <h3>External Links</h3>
           <ul class="footer-links">
-            <li><a href="https://experienceoman.om/" target="_blank" rel="noopener noreferrer">Experience Oman (Tourism)</a></li>
-            <li><a href="https://www.ocec.om/" target="_blank" rel="noopener noreferrer">OCEC Muscat (Venues)</a></li>
-            <li><a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener noreferrer">W3C WCAG 2.2 Standard</a></li>
+            <li><a href="https://experienceoman.om/" target="_blank" rel="noopener noreferrer">Experience Oman</a></li>
+            <li><a href="https://www.ocec.om/" target="_blank" rel="noopener noreferrer">OCEC Muscat</a></li>
+            <li><a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener noreferrer">W3C WCAG 2.2</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 SAMA. All rights reserved &middot; Web Foundations (UFCFTN-30-0)</span>
+        <span>&copy; 2026 SAMA Oman &middot; Web Foundations (UFCFTN-30-0)</span>
         <span>Muscat, Sultanate of Oman</span>
       </div>
     </div>

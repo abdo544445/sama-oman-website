@@ -3,19 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SAMA (سما) helps residents, students, and visitors discover workshops, exhibitions, outdoor hikes, and cultural events across Oman with clear OMR pricing.">
-  <title>SAMA سما — Discover Oman Through Experiences</title>
-  <!-- Typography paired per Task 1 Branding Guide -->
+  <meta name="description" content="SAMA (سما) lists local workshops, mountain walks, exhibitions, and talks across Oman with clear schedules and Omani Rial (OMR) pricing.">
+  <title>SAMA سما — Local Activities &amp; Workshops in Oman</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@700&family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <!-- Single shared external CSS3 stylesheet (no frameworks) -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Global Header & Consistent Navigation -->
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="index.html" aria-label="SAMA Home">
@@ -40,17 +37,17 @@
   </header>
 
   <main id="main-content">
-    <!-- Asymmetric Editorial Hero aligned with Task 1 Home Wireframe -->
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="hero-grid">
-        <div class="hero-content">
-          <span class="hero-eyebrow">Discover &middot; Join &middot; Create</span>
-          <h1 id="hero-heading">Discover Oman Through Experiences</h1>
-          <p class="hero-lead">Find and join activities, events and workshops across Oman — clearly priced in Omani Rials (OMR).</p>
+    <!-- Asymmetric sunlit editorial hero -->
+    <section class="hero-editorial" aria-labelledby="hero-heading">
+      <div class="container hero-split">
+        <div class="hero-copy">
+          <span class="meta-label hero-eyebrow">Muscat &middot; Al Dakhiliyah &middot; Al Batinah</span>
+          <h1 id="hero-heading">Things to do in Oman, <em>clearly priced</em> in Rials.</h1>
+          <p class="hero-lead">Workshops, guided mountain walks, cycling mornings, and gallery openings listed with straightforward times, towns, and OMR fees.</p>
 
           <form class="hero-search" action="explore.html" method="get" role="search" aria-label="Search Oman activities">
-            <label class="sr-only" for="hero-q">Search activities, events or locations</label>
-            <input id="hero-q" name="q" type="search" placeholder="Search activities, events or locations...">
+            <label class="sr-only" for="hero-q">Search activities, towns, or topics</label>
+            <input id="hero-q" name="q" type="search" placeholder="Painting, hiking, Muttrah...">
             <label class="sr-only" for="hero-wilayat">Choose wilayat</label>
             <select id="hero-wilayat" name="wilayat" class="hero-select">
               <option value="all">All Oman</option>
@@ -60,140 +57,187 @@
               <option value="Nizwa">Nizwa</option>
               <option value="Muttrah">Muttrah</option>
             </select>
-            <button class="btn btn-accent" type="submit">Search</button>
+            <button class="btn btn-accent btn-sm" type="submit">Search</button>
           </form>
 
-          <div class="hero-meta">
-            <span>All prices in OMR</span>
-            <span>No unrelated promoted ads</span>
-            <span>WCAG 2.2 AA contrast</span>
+          <div class="hero-footnote">
+            <span>All fees shown in OMR</span>
+            <span>No sponsored placements</span>
+            <span>Direct organiser messages</span>
           </div>
         </div>
 
-        <div class="hero-media">
-          <img src="images/hero_oman.jpg" alt="Historic Omani coastal stone fort overlooking turquoise sea water and Hajar mountains at golden hour" width="1344" height="756">
+        <figure class="hero-figure">
+          <div class="hero-frame">
+            <img src="images/hero_oman.jpg" alt="Historic Omani coastal stone fort overlooking turquoise sea water and Hajar mountains at dusk" width="1344" height="756">
+          </div>
+          <figcaption class="photo-caption">
+            <span>Coastal Watchtower, Muscat</span>
+            <span>December 2026 Schedule</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Ruled category index directory -->
+    <section class="band-index" aria-labelledby="cat-heading">
+      <div class="container">
+        <div class="editorial-head">
+          <div>
+            <span class="meta-label">Browse by Subject</span>
+            <h2 id="cat-heading">Six ways to spend a weekend</h2>
+          </div>
+          <a class="text-link" href="explore.html">See full calendar &rarr;</a>
+        </div>
+
+        <div class="category-index">
+          <a class="cat-row" href="explore.html?category=Art%20%26%20Culture">
+            <span class="cat-num">01</span>
+            <span>
+              <span class="cat-title">Art &amp; Culture</span>
+              <span class="cat-sub">Studio painting and drawing sessions</span>
+            </span>
+            <span class="cat-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="cat-row" href="explore.html?category=Outdoors%20%26%20Adventure">
+            <span class="cat-num">02</span>
+            <span>
+              <span class="cat-title">Outdoors &amp; Adventure</span>
+              <span class="cat-sub">Guided ridge walks in Al Hamra</span>
+            </span>
+            <span class="cat-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="cat-row" href="explore.html?category=Workshops">
+            <span class="cat-num">03</span>
+            <span>
+              <span class="cat-title">Workshops</span>
+              <span class="cat-sub">Small-group photography and craft</span>
+            </span>
+            <span class="cat-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="cat-row" href="explore.html?category=Conferences">
+            <span class="cat-num">04</span>
+            <span>
+              <span class="cat-title">Conferences</span>
+              <span class="cat-sub">Student talks and design clinics</span>
+            </span>
+            <span class="cat-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="cat-row" href="explore.html?category=Sports%20%26%20Fitness">
+            <span class="cat-num">05</span>
+            <span>
+              <span class="cat-title">Sports &amp; Fitness</span>
+              <span class="cat-sub">Early morning corniche rides</span>
+            </span>
+            <span class="cat-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="cat-row" href="explore.html?category=Events%20%26%20Exhibitions">
+            <span class="cat-num">06</span>
+            <span>
+              <span class="cat-title">Events &amp; Exhibitions</span>
+              <span class="cat-sub">Free gallery shows in Nizwa</span>
+            </span>
+            <span class="cat-arrow" aria-hidden="true">&rarr;</span>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- 6 Category Tiles aligned with Task 1 Wireframe -->
-    <section class="section" aria-labelledby="cat-heading">
+    <!-- Asymmetric editorial magazine spread -->
+    <section class="band-magazine" aria-labelledby="featured-heading">
       <div class="container">
-        <div class="section-header">
+        <div class="editorial-head editorial-head-ruled">
           <div>
-            <span class="section-kicker">Browse by Interest</span>
-            <h2 id="cat-heading">Explore Activities by Category</h2>
+            <span class="meta-label">December Programme</span>
+            <h2 id="featured-heading">On this month across Oman</h2>
           </div>
-          <a class="section-link" href="explore.html">Browse all activities</a>
+          <a class="text-link" href="explore.html">All 6 listings &rarr;</a>
         </div>
 
-        <div class="category-strip">
-          <a class="category-tile" href="explore.html?category=Art%20%26%20Culture">
-            <strong>Art &amp; Culture</strong>
-            <span>Studios &amp; painting</span>
-          </a>
-          <a class="category-tile" href="explore.html?category=Outdoors%20%26%20Adventure">
-            <strong>Outdoors &amp; Adventure</strong>
-            <span>Mountain hikes</span>
-          </a>
-          <a class="category-tile" href="explore.html?category=Workshops">
-            <strong>Workshops</strong>
-            <span>Hands-on learning</span>
-          </a>
-          <a class="category-tile" href="explore.html?category=Conferences">
-            <strong>Conferences</strong>
-            <span>Tech &amp; design talks</span>
-          </a>
-          <a class="category-tile" href="explore.html?category=Sports%20%26%20Fitness">
-            <strong>Sports &amp; Fitness</strong>
-            <span>Coastal cycling</span>
-          </a>
-          <a class="category-tile" href="explore.html?category=Events%20%26%20Exhibitions">
-            <strong>Events &amp; Exhibitions</strong>
-            <span>Local showcases</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured Activities -->
-    <section class="section section-paper" aria-labelledby="featured-heading">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-kicker">Curated Picks</span>
-            <h2 id="featured-heading">Featured Activities This Week</h2>
-          </div>
-          <a class="section-link" href="explore.html">View all 6 activities</a>
-        </div>
-
-        <div class="activities-grid">
-          <article class="activity-card">
-            <div class="card-media">
-              <img src="images/act_painting.jpg" alt="Sunlit painting workshop in Muscat with wooden easels and coastal canvases" width="900" height="675" loading="lazy">
-              <span class="card-tag">Art &amp; Culture</span>
+        <div class="magazine-grid">
+          <article class="story-lead">
+            <div class="story-lead-media">
+              <img src="images/act_painting.jpg" alt="Sunlit painting workshop in Muscat with wooden easels and coastal canvases" width="900" height="675">
             </div>
-            <div class="card-body">
-              <p class="card-meta">Muscat, Oman &middot; 15 Dec 2026</p>
-              <h3><a href="activity-details.html?id=painting-workshop">Painting Workshop</a></h3>
-              <p class="card-desc">A creative workshop for all skill levels to explore painting techniques with a local artist.</p>
-              <div class="card-footer">
-                <span class="price-omr">10.00 OMR</span>
-                <a class="btn btn-primary btn-sm" href="activity-details.html?id=painting-workshop">View Details</a>
-              </div>
+            <p class="story-meta-line">
+              <span>Art &amp; Culture</span>
+              <span class="meta-sep" aria-hidden="true">&middot;</span>
+              <span>Muscat</span>
+              <span class="meta-sep" aria-hidden="true">&middot;</span>
+              <span>15 Dec 2026</span>
+            </p>
+            <h3><a href="activity-details.html?id=painting-workshop">Painting Workshop</a></h3>
+            <p>A three-hour tabletop studio session led by Muscat Art Community. Bring yourself; canvases, brushes, and coastal references are ready when you arrive.</p>
+            <div class="story-foot">
+              <span class="price-omr">10.00 OMR</span>
+              <a class="text-link" href="activity-details.html?id=painting-workshop">Read schedule &amp; book &rarr;</a>
             </div>
           </article>
 
-          <article class="activity-card">
-            <div class="card-media">
-              <img src="images/act_hiking.jpg" alt="Two hikers walking along a mountain ridge trail in Al Hamra, Oman at sunset" width="900" height="675" loading="lazy">
-              <span class="card-tag">Outdoors &amp; Adventure</span>
-            </div>
-            <div class="card-body">
-              <p class="card-meta">Al Hamra, Oman &middot; 18 Dec 2026</p>
-              <h3><a href="activity-details.html?id=mountain-hiking">Mountain Hiking</a></h3>
-              <p class="card-desc">Guided sunset ridge walk overlooking dramatic limestone valleys near Al Hamra.</p>
-              <div class="card-footer">
+          <div class="story-stack">
+            <article class="story-compact">
+              <div class="story-compact-media">
+                <img src="images/act_hiking.jpg" alt="Two hikers walking along a mountain ridge trail in Al Hamra at sunset" width="900" height="675">
+              </div>
+              <div>
+                <p class="story-meta-line">
+                  <span>Al Hamra</span>
+                  <span class="meta-sep" aria-hidden="true">&middot;</span>
+                  <span>18 Dec</span>
+                </p>
+                <h3><a href="activity-details.html?id=mountain-hiking">Mountain Hiking</a></h3>
+                <p>Guided late-afternoon ridge walk above the terraced valleys with tea at dusk.</p>
                 <span class="price-omr">12.00 OMR</span>
-                <a class="btn btn-primary btn-sm" href="activity-details.html?id=mountain-hiking">View Details</a>
               </div>
-            </div>
-          </article>
+            </article>
 
-          <article class="activity-card">
-            <div class="card-media">
-              <img src="images/act_photography.jpg" alt="Photographers capturing dhows and seafront arches along Muttrah Corniche at golden hour" width="900" height="675" loading="lazy">
-              <span class="card-tag">Workshops</span>
-            </div>
-            <div class="card-body">
-              <p class="card-meta">Muttrah, Oman &middot; 29 Dec 2026</p>
-              <h3><a href="activity-details.html?id=photography-walk">Photography Walk</a></h3>
-              <p class="card-desc">Golden-hour walking session along Muttrah Corniche exploring light and architecture.</p>
-              <div class="card-footer">
-                <span class="price-omr">5.00 OMR</span>
-                <a class="btn btn-primary btn-sm" href="activity-details.html?id=photography-walk">View Details</a>
+            <article class="story-compact">
+              <div class="story-compact-media">
+                <img src="images/act_photography.jpg" alt="Photographers capturing dhows and seafront arches along Muttrah Corniche at golden hour" width="900" height="675">
               </div>
-            </div>
-          </article>
+              <div>
+                <p class="story-meta-line">
+                  <span>Muttrah</span>
+                  <span class="meta-sep" aria-hidden="true">&middot;</span>
+                  <span>29 Dec</span>
+                </p>
+                <h3><a href="activity-details.html?id=photography-walk">Photography Walk</a></h3>
+                <p>Harbour-light framing walk along the Corniche. Phones and cameras welcome.</p>
+                <span class="price-omr">5.00 OMR</span>
+              </div>
+            </article>
+
+            <article class="story-compact">
+              <div class="story-compact-media">
+                <img src="images/act_cycling.jpg" alt="Four cyclists riding along Sohar Corniche in early morning light" width="900" height="675">
+              </div>
+              <div>
+                <p class="story-meta-line">
+                  <span>Sohar</span>
+                  <span class="meta-sep" aria-hidden="true">&middot;</span>
+                  <span>20 Dec</span>
+                </p>
+                <h3><a href="activity-details.html?id=cycling-experience">Cycling Experience</a></h3>
+                <p>Relaxed 14 km morning loop beside the palms with a waterfront water stop.</p>
+                <span class="price-omr">Free</span>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Organiser Callout Band aligned with Task 1 Wireframe -->
-    <section class="section" aria-labelledby="host-heading">
-      <div class="container">
-        <div class="organiser-band">
-          <div class="organiser-band-text">
-            <span class="hero-eyebrow">For Event Organisers</span>
-            <h2 id="host-heading">Organising an Activity or Workshop?</h2>
-            <p>Request a space and bring your event to life in Oman. Complete one structured form with your preferred wilayat, capacity, and accessibility needs.</p>
-            <div>
-              <a class="btn btn-accent" href="request-space.html">Request a Space</a>
-            </div>
-          </div>
-          <div class="organiser-band-media">
-            <img src="images/act_exhibition.jpg" alt="Contemporary Omani gallery space with framed coastal and desert photography" width="900" height="675" loading="lazy">
-          </div>
+    <!-- Quiet sand-toned organiser invitation featuring unused local pottery photography -->
+    <section class="band-host" aria-labelledby="host-heading">
+      <div class="container host-split">
+        <div class="host-media">
+          <img src="images/act_pottery.jpg" alt="Hands shaping a terracotta clay bowl on a wooden workbench beside teal glazed mugs in an Omani studio" width="900" height="675">
+        </div>
+        <div class="host-copy">
+          <span class="meta-label">For Local Organisers</span>
+          <h2 id="host-heading">Need a room for your next workshop?</h2>
+          <p>Share your town, date, expected seat count, and access needs in one short enquiry form. We reply within two business days with matching studio, hall, or courtyard spaces.</p>
+          <a class="btn btn-primary" href="request-space.html">Request a Space</a>
         </div>
       </div>
     </section>
@@ -204,29 +248,29 @@
       <div class="footer-grid">
         <div>
           <p class="footer-brand">SAMA <span>سما</span></p>
-          <p>Connecting residents, students, and visitors with activities, creative workshops, and venues across Oman.</p>
+          <p>A local calendar for workshops, walks, exhibitions, and venue requests across the Sultanate of Oman.</p>
         </div>
         <div>
-          <h3>Pages</h3>
+          <h3>Directory</h3>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="explore.html">Explore Activities</a></li>
             <li><a href="activity-details.html?id=painting-workshop">Activity Details</a></li>
             <li><a href="request-space.html">Request a Space</a></li>
-            <li><a href="about.html">About SAMA &amp; FAQ</a></li>
+            <li><a href="about.html">About &amp; FAQ</a></li>
           </ul>
         </div>
         <div>
-          <h3>External Resources</h3>
+          <h3>External Links</h3>
           <ul class="footer-links">
-            <li><a href="https://experienceoman.om/" target="_blank" rel="noopener noreferrer">Experience Oman (Tourism)</a></li>
-            <li><a href="https://www.ocec.om/" target="_blank" rel="noopener noreferrer">OCEC Muscat (Venues)</a></li>
-            <li><a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener noreferrer">W3C WCAG 2.2 Standard</a></li>
+            <li><a href="https://experienceoman.om/" target="_blank" rel="noopener noreferrer">Experience Oman</a></li>
+            <li><a href="https://www.ocec.om/" target="_blank" rel="noopener noreferrer">OCEC Muscat</a></li>
+            <li><a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener noreferrer">W3C WCAG 2.2</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 SAMA. All rights reserved &middot; Web Foundations (UFCFTN-30-0)</span>
+        <span>&copy; 2026 SAMA Oman &middot; Web Foundations (UFCFTN-30-0)</span>
         <span>Muscat, Sultanate of Oman</span>
       </div>
     </div>

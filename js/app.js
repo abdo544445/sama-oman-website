@@ -24,7 +24,7 @@
       organiser: "Muscat Art Community",
       organiserBio: "A local group that organises art workshops and creative events across Oman.",
       image: "images/act_painting.jpg",
-      gallery: ["images/act_painting.jpg", "images/act_exhibition.jpg", "images/act_photography.jpg", "images/hero_oman.jpg"],
+      gallery: ["images/act_painting.jpg", "images/act_pottery.jpg", "images/act_exhibition.jpg", "images/act_photography.jpg"],
       alt: "Sunlit painting workshop in Muscat with tabletop easels, coastal canvases, brushes, and palettes",
       intro: "A creative workshop for all skill levels to explore painting techniques, learn from a local artist, and create your own artwork.",
       about: "Join a hands-on painting workshop where you will learn basic and advanced techniques, get guidance from an experienced artist, and create your own painting to take home."
@@ -44,7 +44,7 @@
       organiser: "Hajar Trail Guides",
       organiserBio: "Certified Omani outdoor leaders guiding safe mountain trails in Al Dakhiliyah.",
       image: "images/act_hiking.jpg",
-      gallery: ["images/act_hiking.jpg", "images/hero_oman.jpg", "images/act_photography.jpg", "images/act_cycling.jpg"],
+      gallery: ["images/act_hiking.jpg", "images/act_desert.jpg", "images/hero_oman.jpg", "images/act_photography.jpg"],
       alt: "Two hikers walking along a scenic mountain ridge trail in Al Hamra, Oman at sunset",
       intro: "Guided ridge hike overlooking dramatic limestone cliffs and terraced valleys near Al Hamra.",
       about: "Explore scenic mountain footpaths with experienced local guides, enjoying sunset viewpoints and traditional Omani tea and halwa at the summit rest."
@@ -86,7 +86,7 @@
       image: "images/act_exhibition.jpg",
       gallery: ["images/act_exhibition.jpg", "images/act_painting.jpg", "images/act_photography.jpg", "images/hero_oman.jpg"],
       alt: "Minimalist contemporary art gallery displaying framed Omani desert and coastal photography",
-      intro: "Curated gallery showcasing 24 emerging Omani painters and photographers inspired by landscape and craft.",
+      intro: "Gallery exhibition featuring 24 emerging Omani painters and photographers inspired by landscape and craft.",
       about: "Walk through sunlit gallery rooms featuring contemporary coastal seascapes, desert studies, and afternoon curator conversations."
     },
     {
@@ -170,19 +170,22 @@
     img.alt = act.alt;
     img.width = 900;
     img.height = 675;
-    img.loading = "lazy";
-    const tag = document.createElement("span");
-    tag.className = "card-tag";
-    tag.textContent = act.category;
+    img.loading = "eager";
     media.appendChild(img);
-    media.appendChild(tag);
 
     const body = document.createElement("div");
     body.className = "card-body";
 
     const meta = document.createElement("p");
     meta.className = "card-meta";
-    meta.textContent = act.wilayat + ", Oman \u00B7 " + act.date;
+    const metaCat = document.createTextNode(act.wilayat + " \u00B7 ");
+    const metaDate = document.createElement("span");
+    metaDate.className = "card-meta-date";
+    metaDate.textContent = act.date;
+    const metaCatTag = document.createTextNode(" \u2014 " + act.category);
+    meta.appendChild(metaCat);
+    meta.appendChild(metaDate);
+    meta.appendChild(metaCatTag);
 
     const heading = document.createElement("h3");
     const link = document.createElement("a");
@@ -200,9 +203,9 @@
     price.className = "price-omr";
     price.textContent = act.priceLabel;
     const btn = document.createElement("a");
-    btn.className = "btn btn-primary btn-sm";
+    btn.className = "text-link";
     btn.href = "activity-details.html?id=" + encodeURIComponent(act.id);
-    btn.textContent = "View Details";
+    btn.textContent = "View details \u2192";
     foot.appendChild(price);
     foot.appendChild(btn);
 
@@ -227,8 +230,8 @@
     if (emptyState) emptyState.hidden = true;
     if (resultsCount) {
       resultsCount.textContent =
-        "Showing " + list.length + (list.length === 1 ? " verified activity" : " verified activities") +
-        " across Oman — all prices in OMR.";
+        "Showing " + list.length + (list.length === 1 ? " listing" : " listings") +
+        " across Oman — all fees in OMR.";
     }
     list.forEach(function (act) {
       activitiesGrid.appendChild(buildActivityCard(act));

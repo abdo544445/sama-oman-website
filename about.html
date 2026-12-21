@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about SAMA's mission to connect Oman through accessible activities, browse frequently asked questions, and find official Oman tourism resources.">
+  <title>About SAMA — سما</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@700&family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="SAMA Home">
+        <span class="brand-wordmark">SAMA</span>
+        <span class="brand-arabic" lang="ar" dir="rtl">سما</span>
+      </a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="explore.html">Explore</a></li>
+          <li><a class="nav-link" href="request-space.html">Request Space</a></li>
+          <li><a class="nav-link" href="about.html" aria-current="page">About</a></li>
+        </ul>
+        <a class="btn btn-accent btn-sm" href="request-space.html">List Event</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner" aria-labelledby="about-heading">
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">About SAMA</li>
+        </ol>
+        <h1 id="about-heading">About SAMA (<span lang="ar" dir="rtl">سما</span>)</h1>
+        <p>Named after the Arabic word for "sky", SAMA brings workshops, outdoor adventures, and cultural gatherings in Oman together in one calm, accessible place.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="mission-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media">
+            <img src="images/act_exhibition.jpg" alt="Visitors viewing framed photographs of Oman in a modern minimalist gallery" width="900" height="675">
+          </div>
+          <div>
+            <span class="section-kicker">Our Purpose</span>
+            <h2 id="mission-heading">Designed around how people actually discover events in Oman.</h2>
+            <p>Comparing global event platforms highlighted common gaps for Oman users: missing OMR currency options, unrelated promoted search results, cluttered descriptions, and limited local language planning. SAMA addresses each issue with simple structure, clear schedules, and accessible design.</p>
+            <p>This website implements the Task 1 design specification using semantic HTML5, one shared external CSS3 stylesheet with Grid and Flexbox, and event-driven JavaScript.</p>
+            <a class="btn btn-primary" href="explore.html">Explore Activities</a>
+          </div>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card">
+            <h3>Local-First Clarity</h3>
+            <p>Every activity displays prices in Omani Rials (OMR) and matches your chosen governorate without unrelated ads.</p>
+          </div>
+          <div class="value-card">
+            <h3>Accessible by Default</h3>
+            <p>Built to WCAG 2.2 AA contrast ratios, semantic landmarks, keyboard focus indicators, and labelled HTML5 forms.</p>
+          </div>
+          <div class="value-card">
+            <h3>Arabic-Ready Vision</h3>
+            <p>Bilingual branding and logical CSS properties prepare SAMA for a future right-to-left (RTL) Arabic edition.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-paper" aria-labelledby="faq-heading">
+      <div class="container faq-layout">
+        <!-- Native Accessible Accordion (<details>/<summary>, no headings inside summary) -->
+        <div class="accordion">
+          <div class="section-header" style="margin-bottom:1.15rem;">
+            <h2 id="faq-heading">Frequently Asked Questions</h2>
+            <button id="expand-all-btn" class="btn btn-outline btn-sm" type="button" aria-expanded="false">Expand all answers</button>
+          </div>
+
+          <details>
+            <summary>Are all activity prices displayed in Omani Rials (OMR)?</summary>
+            <div class="accordion-body">
+              <p>Yes. Every paid activity lists its exact price in OMR, and free community events are labelled clearly as "Free".</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>How do organisers request a space for a workshop or exhibition?</summary>
+            <div class="accordion-body">
+              <p>Visit the <a href="request-space.html">Request a Space</a> page, complete the labelled enquiry form, and receive an instant reference summary on screen.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Can I contact an event organiser directly?</summary>
+            <div class="accordion-body">
+              <p>Yes. Open any activity details page and select "Message Organiser Directly" to send a quick question inside the page without switching apps.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>Will Arabic language support be added later?</summary>
+            <div class="accordion-body">
+              <p>Arabic RTL layout support using Noto Sans Arabic is planned as a Phase 2 enhancement, reflecting our evaluation of international platforms.</p>
+            </div>
+          </details>
+        </div>
+
+        <aside class="content-card" aria-labelledby="ext-heading">
+          <h2 id="ext-heading">Useful Oman &amp; Web Links</h2>
+          <p class="field-hint">External resources open safely in a new tab.</p>
+          <ul class="external-links-list">
+            <li><a href="https://experienceoman.om/" target="_blank" rel="noopener noreferrer"><span>Experience Oman</span> <span aria-hidden="true">&#8599;</span></a></li>
+            <li><a href="https://www.ocec.om/" target="_blank" rel="noopener noreferrer"><span>OCEC Muscat Venues</span> <span aria-hidden="true">&#8599;</span></a></li>
+            <li><a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener noreferrer"><span>W3C WCAG 2.2 Guidelines</span> <span aria-hidden="true">&#8599;</span></a></li>
+            <li><a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer"><span>W3C Markup Validator</span> <span aria-hidden="true">&#8599;</span></a></li>
+          </ul>
+          <p style="margin-top:1.25rem; font-size:0.9rem; color:var(--color-muted);">
+            <strong>Contact:</strong> hello@sama-oman.example<br>
+            <strong>Location:</strong> Muscat, Sultanate of Oman
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">SAMA <span>سما</span></p>
+          <p>Connecting residents, students, and visitors with activities, creative workshops, and venues across Oman.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore Activities</a></li>
+            <li><a href="activity-details.html?id=painting-workshop">Activity Details</a></li>
+            <li><a href="request-space.html">Request a Space</a></li>
+            <li><a href="about.html">About SAMA &amp; FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>External Resources</h3>
+          <ul class="footer-links">
+            <li><a href="https://experienceoman.om/" target="_blank" rel="noopener noreferrer">Experience Oman (Tourism)</a></li>
+            <li><a href="https://www.ocec.om/" target="_blank" rel="noopener noreferrer">OCEC Muscat (Venues)</a></li>
+            <li><a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener noreferrer">W3C WCAG 2.2 Standard</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 SAMA Oman &middot; Academic Project (UFCFTN-30-0)</span>
+        <span>Muscat, Sultanate of Oman</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

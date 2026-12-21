@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore workshops, mountain hikes, cycling rides, art exhibitions, conferences, and photography walks across Omani wilayats with clear OMR pricing.">
+  <title>Explore Activities — SAMA سما</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@700&family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="SAMA Home">
+        <span class="brand-wordmark">SAMA</span>
+        <span class="brand-arabic" lang="ar" dir="rtl">سما</span>
+      </a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="explore.html" aria-current="page">Explore</a></li>
+          <li><a class="nav-link" href="request-space.html">Request Space</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+        <a class="btn btn-accent btn-sm" href="request-space.html">List Event</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner" aria-labelledby="explore-heading">
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Explore Activities</li>
+        </ol>
+        <h1 id="explore-heading">Explore Activities</h1>
+        <p>Find experiences that match your interests across Oman — filtered strictly by category, wilayat, and transparent OMR pricing.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Search and filter activities">
+      <div class="container">
+        <form id="filter-form" class="filter-panel" aria-label="Filter activities">
+          <div class="filter-grid">
+            <div class="field">
+              <label for="search-input">Search activities</label>
+              <input id="search-input" name="q" type="search" placeholder="Search activities...">
+            </div>
+
+            <div class="field">
+              <label for="category-select">Category</label>
+              <select id="category-select" name="category">
+                <option value="all">All Categories</option>
+                <option value="Art &amp; Culture">Art &amp; Culture</option>
+                <option value="Outdoors &amp; Adventure">Outdoors &amp; Adventure</option>
+                <option value="Workshops">Workshops</option>
+                <option value="Conferences">Conferences</option>
+                <option value="Sports &amp; Fitness">Sports &amp; Fitness</option>
+                <option value="Events &amp; Exhibitions">Events &amp; Exhibitions</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="wilayat-select">Wilayat</label>
+              <select id="wilayat-select" name="wilayat">
+                <option value="all">All Wilayats</option>
+                <option value="Muscat">Muscat</option>
+                <option value="Al Hamra">Al Hamra</option>
+                <option value="Sohar">Sohar</option>
+                <option value="Nizwa">Nizwa</option>
+                <option value="Muttrah">Muttrah</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="price-select">Price (OMR)</label>
+              <select id="price-select" name="price">
+                <option value="all">Any price</option>
+                <option value="free">Free</option>
+                <option value="paid">Paid (OMR)</option>
+              </select>
+            </div>
+
+            <div class="filter-actions">
+              <button class="btn btn-primary" type="submit">Apply</button>
+              <button id="reset-filters" class="btn btn-outline" type="button">Reset</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="results-bar">
+          <p id="results-count" aria-live="polite">Loading verified Oman activities...</p>
+          <span>Sorted by upcoming date</span>
+        </div>
+
+        <div id="activities-grid" class="activities-grid"></div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <h2>No matching activities found</h2>
+          <p>Try resetting one filter or selecting "All Wilayats" to browse every listed activity.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">SAMA <span>سما</span></p>
+          <p>Connecting residents, students, and visitors with activities, creative workshops, and venues across Oman.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore Activities</a></li>
+            <li><a href="activity-details.html?id=painting-workshop">Activity Details</a></li>
+            <li><a href="request-space.html">Request a Space</a></li>
+            <li><a href="about.html">About SAMA &amp; FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>External Resources</h3>
+          <ul class="footer-links">
+            <li><a href="https://experienceoman.om/" target="_blank" rel="noopener noreferrer">Experience Oman (Tourism)</a></li>
+            <li><a href="https://www.ocec.om/" target="_blank" rel="noopener noreferrer">OCEC Muscat (Venues)</a></li>
+            <li><a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener noreferrer">W3C WCAG 2.2 Standard</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 SAMA. All rights reserved &middot; Web Foundations (UFCFTN-30-0)</span>
+        <span>Muscat, Sultanate of Oman</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
